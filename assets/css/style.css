@@ -112,9 +112,6 @@ h3 { font-size: clamp(1.75rem, 3.2vw, 3.2rem); line-height: 1.04; letter-spacing
 .project-label { display: flex; align-items: center; gap: .58rem; color: var(--violet); margin-bottom: .72rem; }
 .project-label > span { flex: 0 0 .52rem; height: .52rem; background: #6a52a3; }
 .featured-copy > p:not(.project-label), .project-copy > p:not(.project-label) { color: #484557; margin-top: .86rem; }
-.fact { margin-top: 1rem; padding-left: .8rem; border-left: 2px solid #7958b6; }
-.fact dt { color: var(--violet); font-size: .83rem; font-weight: 750; }
-.fact dd { font-size: .94rem; line-height: 1.5; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin-top: 1.12rem; }
 .tags li { border: 1px solid #bfb5d0; border-radius: 1rem; padding: .15rem .55rem; font-size: .77rem; font-weight: 650; white-space: nowrap; }
 .project-actions { margin-top: 1.35rem; }
