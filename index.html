@@ -3,16 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Moustapha Madiop Niang, élève-ingénieur en télécommunications et réseaux. Projets SOC, IAM et réseaux. Stage de fin d’études de six mois à partir d’avril 2027.">
+  <meta name="description" content="Étudiant en dernière année à Sup Galilée, je cherche un stage de six mois dès avril 2027. Retrouvez mon CV et mes projets publics en cybersécurité, réseaux et développement.">
   <meta name="theme-color" content="#141427">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://taphinho.github.io/Portfolio/">
   <link rel="canonical" href="https://taphinho.github.io/Portfolio/">
-  <meta property="og:title" content="Moustapha Madiop Niang — Portfolio cybersécurité">
-  <meta property="og:description" content="Détection, identité et réseaux. À la recherche d’un stage de fin d’études dès avril 2027.">
+  <meta property="og:title" content="Moustapha Madiop Niang | Portfolio">
+  <meta property="og:description" content="Étudiant en télécommunications et réseaux à Sup Galilée. Mes projets sur GitHub et mon CV pour un stage de fin d’études en avril 2027.">
   <link rel="icon" href="assets/images/monogram.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261201-photo">
-  <script src="assets/js/script.js?v=20261201" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261201-projets">
   <title>Moustapha Madiop Niang | Cybersécurité et réseaux</title>
 </head>
 <body>
@@ -25,7 +24,6 @@
       </a>
       <nav class="site-nav" aria-label="Navigation principale">
         <a href="#projets">Projets</a>
-        <a href="#banc-essai">Banc d’essai</a>
         <a href="#apropos">Parcours</a>
       </nav>
       <a href="#contact" class="nav-contact">Me contacter</a>
@@ -36,11 +34,11 @@
     <section class="hero" aria-labelledby="titre">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow hero-label"><span aria-hidden="true"></span> Portfolio / Cybersécurité &amp; réseaux</p>
-          <h1 id="titre">La sécurité<br>se <em>vérifie.</em></h1>
-          <p class="hero-intro">Je suis <strong>Moustapha Madiop Niang</strong>, élève-ingénieur à Sup Galilée. Je monte des laboratoires pour tester la détection, le contrôle d’accès et le comportement des réseaux.</p>
+          <p class="eyebrow hero-label"><span aria-hidden="true"></span> Télécommunications et réseaux</p>
+          <h1 id="titre">Moustapha <br><em>Madiop Niang</em></h1>
+          <p class="hero-intro">Je suis en dernière année à Sup Galilée. Récemment, j’ai monté un mini-SOC pour analyser des journaux Linux et un labo Keycloak pour tester le contrôle d’accès.</p>
           <div class="actions">
-            <a class="button button-lime" href="#projets">Explorer mes projets</a>
+            <a class="button button-lime" href="#projets">Voir mes projets</a>
             <a class="button button-outline" href="cv.html">Consulter mon CV</a>
           </div>
         </div>
@@ -75,20 +73,18 @@
 
     <section id="projets" class="wrap section" aria-labelledby="projets-titre">
       <header class="section-head">
-        <div><p class="eyebrow section-label">Projets sélectionnés</p><h2 id="projets-titre">Du labo à la preuve.</h2></div>
-        <p>Pour chaque projet, je présente le problème, ce que j’ai construit et ce que j’ai pu vérifier.</p>
+        <h2 id="projets-titre">Mes projets</h2>
       </header>
 
       <article id="mini-soc" class="featured">
         <div class="featured-copy">
           <p class="eyebrow project-label"><span aria-hidden="true"></span> Détection · Blue Team</p>
           <h3>Mini-SOC Elastic</h3>
-          <p>J’ai monté une chaîne de collecte pour les journaux Debian et écrit une règle de détection des sessions privilégiées liées à <code>sudo</code>.</p>
-          <dl class="fact"><dt>Vérification</dt><dd>Le scénario attendu a déclenché une alerte. Le scénario de contrôle a bien été collecté, sans alerte.</dd></dl>
+          <p>J’ai configuré Filebeat pour envoyer les journaux Debian à Elastic et créé un tableau de bord Kibana pour suivre l’usage de <code>sudo</code>.</p>
+          <dl class="fact"><dt>Résultat du test</dt><dd>Une ouverture de shell en tant que root a déclenché une alerte. Une commande <code>sudo</code> ordinaire a seulement été enregistrée.</dd></dl>
           <ul class="tags" aria-label="Technologies"><li>Elastic Security</li><li>Filebeat</li><li>Docker</li><li>KQL</li></ul>
           <div class="project-actions">
-            <a class="button button-dark" href="#banc-essai">Essayer le triage</a>
-            <a class="text-link" href="https://github.com/Taphinho/mini-soc-elk">Voir le dépôt</a>
+            <a class="text-link" href="https://github.com/Taphinho/mini-soc-elk">Voir le Mini-SOC sur GitHub</a>
           </div>
         </div>
         <figure class="dashboard">
@@ -110,9 +106,9 @@
           <div class="project-copy">
             <p class="eyebrow project-label"><span aria-hidden="true"></span> Identité &amp; accès</p>
             <h3>Laboratoire IAM</h3>
-            <p>J’ai intégré Keycloak à deux applications Django et testé le SSO, l’enrôlement MFA et le refus d’accès quand le rôle requis manque.</p>
+            <p>J’ai relié deux applications Django à Keycloak pour partager la connexion. J’ai testé le deuxième facteur et vérifié qu’un compte sans le bon rôle ne peut pas accéder aux pages protégées.</p>
             <ul class="tags" aria-label="Technologies"><li>Keycloak</li><li>OIDC / PKCE</li><li>MFA</li><li>RBAC</li></ul>
-            <a class="text-link" href="https://github.com/Taphinho/Projet-IAM-keycloak">Voir le dépôt</a>
+            <a class="text-link" href="https://github.com/Taphinho/Projet-IAM-keycloak">Voir le labo IAM sur GitHub</a>
           </div>
         </article>
         <article class="project">
@@ -123,65 +119,77 @@
           <div class="project-copy">
             <p class="eyebrow project-label"><span aria-hidden="true"></span> Réseaux &amp; données</p>
             <h3>Random Forest &amp; IoT</h3>
-            <p>Au L2TI, j’ai préparé les données de simulation produites par mon binôme et évalué quatre classifieurs pour étudier la latence, la fiabilité, le coût de transmission et l’énergie.</p>
+            <p>Pendant mon stage au L2TI, mon binôme a simulé le réseau. J’ai préparé les données et testé quatre modèles Random Forest pour étudier la latence, la fiabilité, le coût de transmission et l’énergie.</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>COOJA</li><li>Contiki-NG</li></ul>
-            <a class="text-link" href="https://github.com/Taphinho/Projet-Technicien-Cooja-Random-Forest">Voir le dépôt</a>
+            <a class="text-link" href="https://github.com/Taphinho/Projet-Technicien-Cooja-Random-Forest">Voir le projet IoT sur GitHub</a>
           </div>
         </article>
-        <article class="project project-compact">
+        <article class="project project-compact" id="stageradar">
           <div class="project-copy">
             <p class="eyebrow project-label"><span aria-hidden="true"></span> Automatisation</p>
             <h3>StageRadar</h3>
-            <p>Une veille de stages auto-hébergée. Elle collecte et déduplique les annonces, explique leur score et centralise le suivi des candidatures.</p>
+            <p>J’ai créé StageRadar en vibe coding, avec l’aide d’une IA pour écrire le code. Je l’ai fait pour regrouper les offres de stage, retirer les doublons et suivre mes candidatures au même endroit.</p>
             <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>SQLite</li><li>Docker</li></ul>
-            <a class="text-link" href="https://github.com/Taphinho/StageRadar">Voir le dépôt</a>
+            <a class="text-link" href="https://github.com/Taphinho/StageRadar">Voir StageRadar sur GitHub</a>
           </div>
-          <a class="more-projects" href="https://github.com/Taphinho?tab=repositories"><span>Autres projets</span><strong>Mes dépôts sur GitHub</strong></a>
         </article>
       </div>
-    </section>
 
-    <section class="lab" id="banc-essai" aria-labelledby="lab-titre">
-      <div class="wrap section lab-inner">
-        <div class="lab-copy">
-          <p class="eyebrow hero-label"><span aria-hidden="true"></span> Banc d’essai</p>
-          <h2 id="lab-titre">À toi de trier<br>le signal.</h2>
-          <p>Deux événements Linux fictifs, inspirés du mini-SOC. Pour chacun, décide si la règle doit lever une alerte.</p>
-          <a class="text-link text-link-light" href="https://github.com/Taphinho/mini-soc-elk">Voir la validation du laboratoire</a>
-        </div>
-        <div class="console">
-          <div class="console-header"><span class="console-status" aria-hidden="true"></span><strong>Console de triage</strong><span>Données fictives</span></div>
-          <fieldset class="case-picker">
-            <legend>Événement à examiner</legend>
-            <div class="case-options">
-              <input type="radio" name="event" id="event-a" value="routine" checked>
-              <label for="event-a">Événement A</label>
-              <input type="radio" name="event" id="event-b" value="privileged">
-              <label for="event-b">Événement B</label>
-            </div>
-          </fieldset>
-          <dl class="event-fields" id="event-fields">
-            <div><dt>Source</dt><dd>journald</dd></div>
-            <div><dt>Processus</dt><dd>sudo</dd></div>
-            <div><dt>Compte cible</dt><dd>root</dd></div>
-            <div><dt>Action</dt><dd id="event-action">tâche de maintenance</dd></div>
-          </dl>
-          <div class="lab-controls" id="lab-controls" aria-label="Quel verdict pour cet événement ?">
-            <button type="button" class="button button-lime" data-verdict="alert">Lever une alerte</button>
-            <button type="button" class="button button-outline" data-verdict="observe">Collecter seulement</button>
-          </div>
-          <p class="verdict" id="lab-verdict" role="status" aria-atomic="true">Choisis le sort de cet événement.</p>
-          <noscript><p class="no-script">A est collecté sans alerte. B correspond à l’ouverture d’un shell avec root comme compte cible et déclenche la règle. Une alerte appelle une vérification du contexte.</p></noscript>
-          <a class="console-link" href="#mini-soc">Retour au projet Mini-SOC</a>
-        </div>
-      </div>
+      <section class="project-catalog" aria-labelledby="autres-projets-titre">
+        <h3 id="autres-projets-titre">Autres projets</h3>
+        <ul class="repository-list">
+          <li>
+            <h4><a href="https://github.com/Taphinho/Coupe-de-france-robotique-2025-Sup-Gallilee---TELECOM1">Coupe de France de robotique 2025</a></h4>
+            <p>Avec l’équipe de Sup Galilée, j’ai travaillé sur le code qui pilote les moteurs et les capteurs de notre robot autonome.</p>
+            <span class="repository-tech">C++ · Arduino</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/Transfert-de-Fichier-en-C">Transfert de fichiers en C</a></h4>
+            <p>Un client et un serveur pour envoyer et récupérer des fichiers sur une connexion TCP.</p>
+            <span class="repository-tech">C · Sockets TCP</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/Server-web-en-python">Serveur web en Python</a></h4>
+            <p>Un petit serveur HTTP qui distribue des fichiers statiques et gère plusieurs connexions à la fois.</p>
+            <span class="repository-tech">Python · HTTP</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/KaayVoter">KaayVoter</a></h4>
+            <p>Une application de vote avec des comptes pour les électeurs et une interface d’administration.</p>
+            <span class="repository-tech">Django · SQLite</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/PassCRACK">PassCRACK</a></h4>
+            <p>Un exercice Java sur les mots de passe et les empreintes MD5, réalisé hors ligne.</p>
+            <span class="repository-tech">Java · MD5</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/DETERMINATION-DE-LA-CONVERGENCE">Détermination de la convergence</a></h4>
+            <p>Un outil en ligne de commande pour étudier la convergence simple ou uniforme d’une suite de fonctions.</p>
+            <span class="repository-tech">Python · SymPy</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/Site-Parrainage-2022">Site de parrainage 2022</a></h4>
+            <p>Un site pour le parrainage de ma promotion de DUT, avec des pages d’annonce, de profil et d’inscription.</p>
+            <span class="repository-tech">HTML · CSS · JavaScript</span>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Taphinho/Portfolio">Ce portfolio</a></h4>
+            <p>Le code de ce site et de la page CV, hébergés sur GitHub Pages.</p>
+            <span class="repository-tech">HTML · CSS · JavaScript</span>
+          </li>
+        </ul>
+      </section>
     </section>
 
     <section class="wrap section journey" id="apropos" aria-labelledby="parcours-titre">
       <div>
-        <p class="eyebrow section-label">Parcours</p>
-        <h2 id="parcours-titre">De Dakar à<br>Villetaneuse.</h2>
-        <p class="journey-intro">Mes études en télécommunications m’ont donné le goût de comprendre comment circule l’information. Aujourd’hui, je m’intéresse à ce qu’on peut observer sur un réseau et à la façon dont on en protège les accès.</p>
+        <h2 id="parcours-titre">Mon parcours</h2>
+        <p class="journey-intro">J’ai commencé mes études en télécommunications à Dakar, puis j’ai rejoint Sup Galilée à Villetaneuse.</p>
+        <ul class="document-links" aria-label="Documents sur GitHub">
+          <li><a class="text-link" href="https://github.com/Taphinho/Mon-CV">CV public sur GitHub</a></li>
+          <li><a class="text-link" href="https://github.com/Taphinho/Certifications">Certificat CRTA sur GitHub</a></li>
+        </ul>
       </div>
       <ol class="timeline">
         <li><span class="eyebrow">Été 2026</span><div><h3>Stage technique au L2TI</h3><p>Analyse de réseaux IoT simulés avec Python et Random Forest.</p></div></li>
@@ -195,9 +203,8 @@
     <section class="contact" id="contact" aria-labelledby="contact-titre">
       <div class="wrap contact-inner">
         <div>
-          <p class="eyebrow section-label">Stage de fin d’études · Avril 2027</p>
-          <h2 id="contact-titre">Parlons de<br>votre équipe.</h2>
-          <p>Je cherche un stage de six mois en Île-de-France, en cybersécurité (SOC, IAM, tests de sécurité), en réseaux ou en DevOps.</p>
+          <h2 id="contact-titre">Contact</h2>
+          <p>Je cherche un stage de six mois en Île-de-France à partir d’avril 2027, en cybersécurité, en réseaux ou en DevOps.</p>
         </div>
         <div class="contact-links">
           <a href="mailto:madiop123niang@gmail.com"><span>Écrire un e-mail</span><small>madiop123niang@gmail.com</small></a>
