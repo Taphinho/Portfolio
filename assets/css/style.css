@@ -87,8 +87,7 @@ h3 { font-size: clamp(1.75rem, 3.2vw, 3.2rem); line-height: 1.04; letter-spacing
 .portrait-grid { position: absolute; inset: 0; z-index: -2; background-image: linear-gradient(#d5c7ff21 1px, transparent 1px), linear-gradient(90deg, #d5c7ff21 1px, transparent 1px); background-size: 1.65rem 1.65rem; mask-image: radial-gradient(ellipse, #000 20%, #0008 85%); }
 .portrait-orbit { position: absolute; z-index: -1; width: 89%; aspect-ratio: 1; border-radius: 50%; border: 1px solid #c8baff70; transform: scaleY(.88) rotate(-17deg); }
 .orbit-inner { width: 73%; border-style: dashed; }
-.portrait-frame img { position: relative; width: 61%; height: auto; aspect-ratio: 720 / 815; object-fit: cover; filter: grayscale(1) contrast(1.13) brightness(1.14); box-shadow: .8rem .8rem 0 #1414279c; border-radius: 46% 46% 2px 2px; }
-.portrait-frame::after { content: ""; pointer-events: none; position: absolute; width: 61%; aspect-ratio: 720 / 815; border-radius: 46% 46% 2px 2px; background: #8062bc; mix-blend-mode: color; opacity: .48; }
+.portrait-frame img { position: relative; width: 61%; height: auto; aspect-ratio: 1; object-fit: cover; box-shadow: .8rem .8rem 0 #1414279c; border-radius: 50%; }
 .portrait-cross { position: absolute; font: 400 1.15rem/1 var(--mono); color: var(--lime); }
 .cross-top { top: .85rem; left: .85rem; }
 .cross-bottom { right: .85rem; bottom: .85rem; }
